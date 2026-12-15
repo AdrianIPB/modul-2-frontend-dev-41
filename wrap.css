@@ -1,0 +1,16 @@
+#wrapper {
+  font-size: 72px;
+  /* default em is 16% */
+  /* font-size: 3em; */
+}
+
+#wrapper > h1 {
+  font-size: 0.5em;
+  /* n px * n em */
+  margin-left: 5em;
+}
+
+#container {
+  font-size: 2rem;
+  margin-right: rem;
+}

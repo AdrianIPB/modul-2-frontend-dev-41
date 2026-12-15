@@ -1,6 +1,0 @@
-FRONTEND:
-A job that works on an interface of a web
-and ensures that the function of every interface works.
-
-HTML    : Defines the structure of web pages.
-CSS     : Defines the layout/decoration of web pages.
