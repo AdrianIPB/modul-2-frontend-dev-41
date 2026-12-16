@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <!-- NOTE -->
+  <!-- 
+
+-- POSITION --
+
+A. Static
+
+
+B. Relative
+    Element tetap berada dalam alur normal dokumen,
+    tetapi bisa digeser relatif terhadap posisi aslinya.
+
+        - Characteristics :
+            > Masih mempertahankan ruang aslinya.
+            > Harus menggunakan top/left/right/bottom (read as N pixels from top/left/right/bottom).
+            < Sering dijadikan referensi parent untuk posisi absolute
+
+
+C. Absolute
+    Elemen keluar dari posisi normal dan
+    doposisikan relatif terhadap parent terdekat
+    yang memiliki posisi selain statik
+
+        - Characteristics :
+            > Tidak mempertahankan
+            > Bisa dikendali penuh dengan top, left, dll.
+            > Jika tidak ada parent berposisi non-static -> relatif ke <body> 
+
+D. Fixed
+    Elemen diposisikan relatif terhaap viewport (layar browser) 
+
+        - Characteristics :
+            > Tidak terpengaruh scroll
+            > Selalu berada di posisi yang sama di layar
+            > Keluar dari normal flow
+
+-- Query --
+A media to make the webpage responsive on different device resolution.
+
+-->
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Position</title>
+    <link rel="stylesheet" href="main-page-style.css" />
+  </head>
+  <body>
+    <!-- Parent Class -->
+    <div id="container-relative">
+      <!-- nth-child -->
+      <div>Box-01</div>
+      <div>Box-02</div>
+      <div>Box-03</div>
+    </div>
+
+    <!-- Parent Class -->
+    <div id="container-absolute">
+      <div>Box-01</div>
+      <div>Box-02</div>
+      <div>Box-03</div>
+    </div>
+
+    <nav id="navbar">
+      <div style="color: bisque">Search</div>
+    </nav>
+  </body>
+</html>

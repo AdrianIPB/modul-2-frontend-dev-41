@@ -1,0 +1,44 @@
+#container01 {
+  height: 100vh;
+  display: grid;
+  grid-template-columns: repeat(10, 1fr); /* 1fr == 1 column */
+  /* grid-template-columns: repeat(6, 1fr); */
+  grid-template-rows: 1fr 1fr; /* 1ft == 1 row */
+  gap: 10px;
+  color: rgb(75, 171, 254); /* text color */
+} 
+
+#container01 > div:nth-child(odd) {
+  background-color: rgb(150, 15, 0);
+}
+
+#container01 > div:nth-child(even) {
+  background-color: rgb(71, 71, 71);
+}
+
+/* ANSWER */
+/* #container01 > #child01{
+    grid-column-start: 1;
+    grid-column-end: 7;
+}
+
+#container01 > #child02{
+    grid-column: 7/11;
+}
+
+#container01 > #child03{
+    grid-column: 1/3;
+}
+#container01 > #child04{
+    grid-column: 3/5;
+
+}
+#container01 > #child05{
+    grid-column: 5/7;
+} */
+
+
+#container01 > #child01{
+    grid-column-start: 1;
+    grid-column-end: 2;
+}

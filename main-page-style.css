@@ -1,0 +1,42 @@
+#container-relative > div {
+  width: 150px;
+  height: 150px;
+  background-color: blue;
+}
+
+#container-relative > div:nth-child(2) {
+  background-color: aqua;
+  position: relative; /* If the position is 0 pixel, it'll remain in its original placement without being fixed to the webpage. Only to the parent .*/
+  /* left: 0px; */
+  /* right: 0px;  */ /* it won't leave the parent's position */
+  left: 20px; /* 20 pixels from the left */
+  top: 10px;
+}
+
+#container-absolute {
+  margin-top: 500px;
+  position: relative;
+}
+
+#container-absolute > div {
+  width: 150px;
+  height: 150px;
+  background-color: turquoise;
+}
+
+#container-absolute > div:nth-child(2) {
+  background-color: rgb(9, 131, 131);
+  position: absolute;
+  /* bottom: 0px; */
+  /* right: 0px; */
+  /* bottom: 300px; */
+  /* top: 10px; */
+}
+
+#navbar {
+  background-color: darkred;
+  width: 100%;
+  height: 30px;
+  position: fixed;
+  top: 0px;
+}

@@ -1,0 +1,10 @@
+#container {
+border: 1px solid black;
+height: 50vh;
+  display: flex; /* displays div content from vertical to horizontal. */
+  justify-content: space-around;
+  /* start: far left, center: middle, end: far right */
+  /* space-around: all content gets all space */
+  /* space-between: far left and right content are placed at the far edge on both sides. The middle content is close to the middle. */
+  align-items: center;
+}

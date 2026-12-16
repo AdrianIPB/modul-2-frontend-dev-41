@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grid Creation</title>
+    <link rel="stylesheet" href="grid-style.css" />
+  </head>
+  <!-- 
+    --- GRID ---
+
+    Grid adalah sistem layout (tata letak) dalam CSS yang digunakan untuk menyusun elemen
+    did dalam sebuah container ke dalam baris (rows) dan kolom (columns) secara dua dimensi.
+
+    Similar to Excel table, it's useful to sort elements into a square shape.
+    
+    Grid prioritizes columns instead of rows
+
+    Property Penting in Grid :
+      > display: grid             > Activate grids
+      > grid-template-columns     > adjust the amount of columns and the size.
+      > grid-template-rows        > adjust the amount of rows
+      > gap                       > Adjust the gaps between items
+      > grid-column-(start/end)   > adjust items' width (n start/n end) | n is the vertical gridline from the left.
+      > grid-column               > alternative --||--
+      > grid-row-(start/end)      > adjust items' height (n start/n end) n is the horizontal gridline from the top. 
+      >grid-row                   > alternative --||--
+
+    -->
+  <body>
+    <div id="wrapper01">
+      <div>01</div>
+      <div>02</div>
+      <div>03</div>
+      <div>04</div>
+      <div>05</div>
+      <div>06</div>
+      <div>07</div>
+      <div>08</div>
+    </div>
+    <br />
+    <div id="container01">
+      <div id="child01">01</div>
+      <div>02</div>
+      <div>03</div>
+      <div>04</div>
+      <div>05</div>
+      <div>06</div>
+      <div>07</div>
+      <div id="child08">08</div>
+    </div>
+  </body>
+</html>
