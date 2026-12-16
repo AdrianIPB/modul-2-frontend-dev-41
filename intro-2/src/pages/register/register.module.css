@@ -1,0 +1,9 @@
+/* Use <filename>.module.css to properly use CSS codes on page folders */
+
+.first {
+  font-size: 100px;
+}
+
+#second{
+    color: green;
+}
