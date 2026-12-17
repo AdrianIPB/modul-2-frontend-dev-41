@@ -1,0 +1,16 @@
+/* Used to make a very specific change to a single file with similar id or class names */
+/* use import <function-name> from <root-file> to use the module.css file.*/
+
+.first {
+  font-size: 30px;
+}
+
+.second {
+  color: rgb(49, 49, 48);
+}
+
+.third {
+  display: flex;
+  justify-content: flex-start;
+  letter-spacing: 2px;
+}

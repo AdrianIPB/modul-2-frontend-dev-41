@@ -1,0 +1,59 @@
+@import url("https://googleapis.com"); /* Used to import text fonts */
+
+@import "tailwindcss"; /* Used to import tailwindcss framework. */
+
+@plugin "daisyui";
+
+
+body{
+  background-color: white;
+}
+
+/* App */
+
+.home-section {
+  display: block;
+  height: 500px;
+  /* background-color: red; */ /* placeholder to check the range */
+}
+
+#profile-button {
+  display: inline-block;
+}
+
+#home-buttons {
+  display: flex;
+  justify-content: space-around;
+  position: relative;
+  top: 100px;
+}
+
+/* ProfileIndex class */
+
+.section-heading {
+  display: flex;
+  justify-content: center;
+}
+
+#return-profile-button {
+  position: relative;
+  top: 100px;
+  display: inline-block;
+}
+
+.section-subtitle {
+  font-size: 15px;
+}
+
+/* ProfileRegister class */
+
+#reg-input {
+  display: grid;
+  grid-template-rows: repeat(3, 1fr);
+  gap: 10px;
+}
+
+#reg-return-button {
+  display: inline-block;
+  margin: 100px 0 0 0;
+}
