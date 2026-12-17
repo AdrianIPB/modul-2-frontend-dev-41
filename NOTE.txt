@@ -11,14 +11,17 @@ Framework: It's like a machine to properly work on a web.
 --- IMPORTANT NOTE [ DISABLE SMART SECURTY FIRST ]---
 
 Code to initiate a react project:
+
 npm create vite@latest intro-react -> type y -> pick React -> pick Typescript -> pick ESLint -> pick Yes DevTools -> pick Yes npm and start now.
 
-run the project: cd.\<react-filename>\ -> npm run dev
+run the project: cd.\<react-filename>\ -> npm dev run
+
+npm run dev 
 
 ---     INSIDE REACT    ---
-.gitignore      : ignores files that won't be pulled into github repository.
-node_modules    : the brain or library of react projects.
-main.tsx & index.css        : most important file.
+.gitignore      		: ignores files that won't be pulled into github repository.
+node_modules    		: the brain or library of react projects.
+main.tsx & index.css        	: most important file.
 
 jsx / tsx : javascript/typescript extension file : 
 to easily implement HTML codes into javascript/typescript.
@@ -27,6 +30,9 @@ to easily implement HTML codes into javascript/typescript.
 /* Mandatory to export default the function. */
 /* function names MUST BE WRITTEN in pascal name */
 
+type 'rfc' hotkey to create an 
+
+
 to get two pages of a react project, ou need react router.
 terminal code: npm i react-router
 
@@ -34,9 +40,16 @@ terminal code: npm i react-router
 
 React uses style={{backgroundColor: 'red', }} for styling
 
+--- package.json ---
+library
+
+
+--- index.html ---
+Header of the website
+
 
 
 
 
 --------TUGAS:------
-Create a react web from scratch. 
+Create a react web from scratch. - Defryan
